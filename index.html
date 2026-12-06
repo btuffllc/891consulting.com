@@ -203,7 +203,8 @@
   footer { padding: 2rem 0 2.5rem; color: var(--ink-soft); font-size: 0.95rem; }
   footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
   footer a { color: var(--cloud); }
-  footer .family { flex-basis: 100%; font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 0.2rem 1.25rem; }
+  footer .pm-credit { flex-basis: 100%; }
+    footer .family { flex-basis: 100%; font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 0.2rem 1.25rem; }
   footer .offices { flex-basis: 100%; font-size: 0.8rem; }
   .apps .sister { margin: 1.25rem 0 0; font-size: 0.95rem; }
 
@@ -218,6 +219,9 @@
     .row { grid-template-columns: 1fr; gap: 0; }
   }
 .pm-loc{white-space:nowrap}
+
+    a.pm-btuff-company { display: inline-flex; align-items: center; gap: 0.28em; }
+    a.pm-btuff-company .btuff-logo { display: block; height: 0.475em; width: auto; }
 </style>
 </head>
 <body>
@@ -382,10 +386,9 @@
 
 <footer>
   <div class="wrap">
-    <span>&copy; 2026 891 Consulting. a B-Tuff Company · <a href="https://b-tuff.co" rel="noopener">B-Tuff.co</a></span>
+    <span>&copy; 2026 891 Consulting &middot; <span class="pm-loc">Shelburne, VT</span></span>
     <span><a href="mailto:admin@b-tuff.co">admin@b-tuff.co</a> &middot; <a href="tel:+15188913314">518-891-3314</a></span>
-    <span class="offices"><span class="pm-loc">Shelburne, VT</span> &middot; Serving Northern New York and New England</span>
-    <span class="family"><span>Also from B-Tuff:</span><a href="https://plinymiller.com" rel="noopener">Pliny Miller Design</a><a href="https://prep4me.app" rel="noopener">Prep4Me</a></span>
+    <span class="pm-credit"><a href="https://plinymiller.com/" rel="noopener">Pliny Miller Design</a> · a <a class="pm-btuff-company" href="https://b-tuff.co/" rel="noopener" aria-label="B-Tuff Company"><img class="btuff-logo" src="/btuff-logo-white.svg" alt="B-Tuff" width="69" height="8"> company</a></span>
   </div>
 </footer>
 
