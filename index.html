@@ -200,12 +200,12 @@
   #status.ok { color: #1c5d36; } #status.bad { color: #b3261e; }
   .fine { font-size: 0.88rem; color: #51636f; margin: 0.9rem 0 0; }
 
-  footer { padding: 2rem 0 2.5rem; color: var(--ink-soft); font-size: 0.95rem; }
-  footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-  footer a { color: var(--cloud); }
-  footer .pm-credit { flex-basis: 100%; }
-    footer .family { flex-basis: 100%; font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 0.2rem 1.25rem; }
-  footer .offices { flex-basis: 100%; font-size: 0.8rem; }
+  footer { padding: 1.5rem 0; color: var(--ink-soft); font-size: 0.95rem; }
+  footer .wrap { display: flex; justify-content: flex-end; align-items: center; }
+  footer .pm-credit { margin: 0; text-align: right; max-width: 100%; }
+  footer a { color: var(--cloud); text-decoration: none; }
+  footer a:hover { color: #fff; }
+  footer a:focus-visible { outline: 2px solid var(--cloud); outline-offset: 3px; }
   .apps .sister { margin: 1.25rem 0 0; font-size: 0.95rem; }
 
   @media (max-width: 860px) {
@@ -218,7 +218,6 @@
     .apps .wrap { grid-template-columns: 1fr; }
     .row { grid-template-columns: 1fr; gap: 0; }
   }
-.pm-loc{white-space:nowrap}
 
     a.pm-btuff-company { display: inline-flex; align-items: center; gap: 0.28em; }
     a.pm-btuff-company .btuff-logo { display: block; height: 0.475em; width: auto; }
@@ -386,9 +385,7 @@
 
 <footer>
   <div class="wrap">
-    <span>&copy; 2026 891 Consulting &middot; <span class="pm-loc">Shelburne, VT</span></span>
-    <span><a href="mailto:admin@b-tuff.co">admin@b-tuff.co</a> &middot; <a href="tel:+15188913314">518-891-3314</a></span>
-    <span class="pm-credit"><a href="https://plinymiller.com/" rel="noopener">Pliny Miller Design</a> · a <a class="pm-btuff-company" href="https://b-tuff.co/" rel="noopener" aria-label="B-Tuff Company"><img class="btuff-logo" src="/btuff-logo-white.svg" alt="B-Tuff" width="69" height="8"> company</a></span>
+    <p class="pm-credit"><a href="https://plinymiller.com/" rel="noopener">Pliny Miller Design</a> · a <a class="pm-btuff-company" href="https://b-tuff.co/" rel="noopener" aria-label="B-Tuff Company"><img class="btuff-logo" src="/btuff-logo-white.svg" alt="B-Tuff" width="69" height="8"> company</a></p>
   </div>
 </footer>
 
